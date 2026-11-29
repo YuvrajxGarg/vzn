@@ -152,6 +152,10 @@ Routines are agent jobs on a schedule: an inbox triage every few hours, a securi
   </tr>
 </table>
 
+### Workflows (Labs)
+
+When a job has stages, use a workflow instead of a routine. It is a small TypeScript file that chains agents, code steps, waits and your approvals into one run that survives restarts: build on two machines and ask before publishing, turn a new bug issue into a pull request, or write a digest of your notes every weekday morning. Turn it on in **Settings → Labs → Workflows**, then read the [workflows guide](docs/user/workflows.md).
+
 ### Talk to it: live voice dictation
 
 <p align="center">
